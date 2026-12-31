@@ -1,0 +1,6 @@
+{
+  "name": "LabBench 3D",
+  "description": "Interactive 3D simulator for Class 12 board chemistry and physics practicals with live apparatus, calculations, and observation logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
